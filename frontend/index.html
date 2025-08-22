@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Fire/Smoke Detection</title>
+	<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+	<div class="container">
+		<h1>Fire/Smoke Detection (YOLOv7)</h1>
+		<div class="controls">
+			<label>Backend URL: <input id="backendUrl" type="text" value="http://localhost:8000" /></label>
+		</div>
+		<section>
+			<h2>Image</h2>
+			<input id="imageInput" type="file" accept="image/*" />
+			<button id="imageSend">Detect</button>
+			<canvas id="canvas"></canvas>
+			<pre id="imageJson"></pre>
+		</section>
+		<section>
+			<h2>Video</h2>
+			<input id="videoInput" type="file" accept="video/*" />
+			<button id="videoSend">Detect (sample frames)</button>
+			<pre id="videoJson"></pre>
+		</section>
+	</div>
+	<script src="script.js"></script>
+</body>
+</html>
